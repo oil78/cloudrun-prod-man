@@ -4,7 +4,7 @@ steps:
     args:
       - 'build'
       - '-t'
-      - '${_REGION}-docker.pkg.dev/$PROJECT_ID/run-artifacts/surf-app:$BUILD_ID'
+      - 'us-central1-docker.pkg.dev/$PROJECT_ID/run-artifacts/surf-app:$BUILD_ID'
       - '.'
         
   # Push the immutable artifact to Artifact Registry
