@@ -6,9 +6,7 @@ steps:
       - '-t'
       - '${_REGION}-docker.pkg.dev/$PROJECT_ID/run-artifacts/surf-app:$BUILD_ID'
       - '.'
-  substitutions:
-    _REGION:europe-west2
-      
+        
   # Push the immutable artifact to Artifact Registry
   - name: 'gcr.io/cloud-builders/docker'
     args:
